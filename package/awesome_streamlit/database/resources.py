@@ -667,6 +667,13 @@ RESOURCES = (
             tags=[tags.APP, tags.CODE],
             author=authors.COLLIN_PRATHER,
         ),
+        Resource(
+            name="Advanced Hybrid RAG",
+            url="https://github.com/ShashankS1011/advanced-hybrid-rag",
+            is_awesome=True,
+            tags=[tags.APP, tags.CODE, tags.NLP, tags.TECHNICAL],
+            author=authors.SHASHANK_SINGH,
+        ),
     ]
     + STREAMLIT_EXAMPLE_APPS
     + STREAMLIT_EXAMPLE_APPS_FAILED_TEST
