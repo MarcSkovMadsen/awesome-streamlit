@@ -43,6 +43,7 @@ DAVID_CHEDZICKI = Author(
 ESTEE_TEY = Author(name="Tey Siew Wen", url="https://github.com/lyqht")
 COLLIN_PRATHER = Author(name="Collin Prather", url="https://github.com/collinprather")
 STEFANO_TABACCO = Author(name="Stefano Tabacco", url="https://github.com/stabacco")
+SHASHANK_SINGH = Author(name="Shashank Singh", url="https://github.com/ShashankS1011")
 
 AUTHORS = [
     ALEXANDRE_DOMINGUES,
@@ -66,4 +67,5 @@ AUTHORS = [
     DOUG_GUTHRIE,
     ESTEE_TEY,
     STEFANO_TABACCO,
+    SHASHANK_SINGH,
 ]
